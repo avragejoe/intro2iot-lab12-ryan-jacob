@@ -47,7 +47,7 @@ bool isRoomDark() {
 }
 
 // ===============================
-// Manual Switch Control – Student 2
+  // Manual Switch Control – Student 2
 bool isButtonActivated() {
   bool state = digitalRead(buttonPin);
   
@@ -57,10 +57,12 @@ bool isButtonActivated() {
   // Button is normally HIGH
   if (state == HIGH) {
     // Button not pressed
-    return true;
+    Serial.println("Off");
+    return false;
   } else {
     // Button pressed
-    return false;
+    Serial.println("On");
+    return true;
   }
 
   // HINT: Serial.print should say "ON" or "OFF" too
